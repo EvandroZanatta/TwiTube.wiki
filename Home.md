@@ -45,5 +45,30 @@ youtube-dl --extract-audio --audio-format mp3 https://www.youtube.com/watch?v=09
     since_id: 0,                                                                                                                                                                                                             
     since_id_str: '0' 
   } 
-}  ```
+}  
+```
 
+```
+{ 
+  hashtags: [],                                                                                                                                                                                                               
+  symbols: [],                                                                                                                                                                                                                
+  user_mentions: [ 
+    { 
+      screen_name: 'YouTube',                                                                                                                                                                                                
+      name: 'YouTube',                                                                                                                                                                                                       
+      id: 10228272,                                                                                                                                                                                                          
+      id_str: '10228272',                                                                                                                                                                                                    
+      indices: [Object] 
+    } 
+  ],                                                                                                                                                                                                 
+  urls: [ 
+    { 
+      url: 'http://t.co/LcTVWbSy1R',                                                                                                                                                                                         
+      expanded_url: 'http://youtu.be/O0ohBz6RbRY?a',                                                                                                                                                                         
+      display_url: 'youtu.be/O0ohBz6RbRY?a',                                                                                                                                                                                 
+      indices: [Object] 
+      
+    } 
+  ] 
+}   
+```
